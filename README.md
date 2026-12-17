@@ -1,4 +1,4 @@
-# Feasto
+ # Feasto
 
 # Why React.js is fast
 - because it can do faster DOM manipulations
@@ -17,7 +17,7 @@
 - To install Parcel bundler := npm install -D parcel
 - Dev Build
 - Local Server
-- HMR = Hot Module Replacement := If we change anything in our code files it automatically reflects the   change in UI by using File Watching Algorithm
+- HMR = Hot Module Replacement := If we change anything in our code files it automatically reflects the change in UI by using File Watching Algorithm
 - File Watching Algorithm - written in c++
 - Caching - Faster Builds saving in Parcel cache
 - Image Optimization
@@ -102,6 +102,16 @@
 -  We can use Allow CORS chrome extension in order to bypass the CORS.
 - In case if we dont want to use chrome extension we can prepend "https://corsproxy.io/?" to  api url.
 - the above link has certain limits like 40 call per minute if it exceeds it may show errors.
+
+# Conditional Rendering.
+- Rendering based on a condition is known as conditional Rendering.
+- can be usefull for Shimmer Ui Conditions
+
+# Shimmer UI 
+- A shimmer Ui resembles the page actual UI, so users will understand how quickly the web or mobile app will load even before the content gas shown up.
+
+# Important Notes
+- Whenever state variable updates, react triggers a reconciliation cycle ( re-renders the component)
 
 
 

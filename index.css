@@ -68,3 +68,24 @@
     display: flex;
     flex-wrap: wrap;
 }
+
+.shimmer-card{
+    margin: 20px;
+    width: 280px;
+    height: 400px;
+    background-color: gray;
+}
+
+.shimmer-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.login-btn{
+    padding: 0 20px;
+    cursor: pointer;
+}
+
+.filter-btn-container{
+    display: flex;
+}
