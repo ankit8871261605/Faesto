@@ -59,7 +59,7 @@ const Body = () => {
             (restaurant) => restaurant?.info?.avgRating > 4.3
           );
           setFilteredRestaurant(topRatedRestaurants);
-        }}>Top Rated Restaurants</button>
+        }}>⭐ Top Rated Restaurants</button>
       </div>
       <div className="restaurant-container">
         {filteredRestaurant.map((restaurant) => (

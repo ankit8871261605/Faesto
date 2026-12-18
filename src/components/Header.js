@@ -14,7 +14,9 @@ const Header = () => {
                 <li>About Us</li> 
                 <li>Contact Us</li>
                 <li>Cart</li>
-                <button onClick={() => {btnText === 'Login' ? setBtntext('LogOut'): setBtntext('Login')}} className="login-btn">{btnText}</button>
+                <button className={btnText === 'Login' ? 'login-btn' : 'logout-btn'} onClick={() => {btnText === 'Login' ? setBtntext('LogOut'): setBtntext('Login')}}>
+                    {btnText}
+                </button>
             </ul>
         </div>
     </div>
